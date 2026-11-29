@@ -1,5 +1,5 @@
 # Leonardo Torres
-### Web Developer (WordPress, Shopify & Custom Code + AI) • Full-Spectrum SEO & Local SEO
+### Full-Stack Web Developer (8+ Yrs) • WordPress, Shopify & Custom Code (AI-Accelerated) • Full-Spectrum Website SEO & Local SEO (Google Business Profile)
 
 **Founder @ Torres Web** — Mais de 8 anos construindo sites de alta conversão e ranqueando empresas no Google.
 
